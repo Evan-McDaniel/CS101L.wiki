@@ -1,6 +1,6 @@
 In this program you are going to simulate a slot machine in Pierson Hall.  The slot machine has 3 reels and each reel will have numbers ranging from 1 to 10.  The user can choose how many chips they start out with.  They are allowed to wager between 1 to the amount of bank they currently have on each spin.  If they match 3 numbers, they will win 10 times their wager.  If they match 2 numbers they will win 3 times their wager.
 
-[](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_4/Screenshot/Screenshot%202021-09-30%20CS101L%20Program_4%20Source%20Code.png)
+![](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_4/Screenshot/Screenshot%202021-09-30%20CS101L%20Program_4%20Source%20Code.png)
 (I split the code to fit into one image) For this Assignment the I wrote the functions play_again, get_wager, get_slot_results, get_matches, get_bank and get_payout to get user values or compute values. After this I wrote a loop to run while the user says so and asked the user for a bank value then run a loop to go until the bank is 0. Then I ask the user for a wager value, compute the slots and then compute the amount of the payout. I displayed this to the screen for the user showing the slots, matches, payout, and new bank account balance. once the bank account is 0 I said the user lost all their money and show how many times it took and the max bank account value. I then ask if they want to play again. 
 
 [](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_4/Screenshot/Screenshot%202021-09-30%20CS101L%20Program_4%20Output.png)
