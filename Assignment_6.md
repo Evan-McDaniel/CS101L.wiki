@@ -1,3 +1,4 @@
 The Caesar Cipher is an encryption/decryption method that shifts the alphabet.  For instance, if you have a cipher that shifts by 1, A would become B, B would become C, Z would wrap and become A.  To decrypt that cipher you simply shift by -1.  It is a very simple cipher that is easily broken.  http://en.wikipedia.org/wiki/Caesar_cipher
 We need you to write a utility that Encodes and Decodes a Cipher.
 ![](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_6/Screenshot/Screenshot%202021-10-14%20CS101L%20Program_6%20Source%20code.png)
+![]https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_6/Screenshot/Screenshot%202021-10-14%20CS101L%20Program_6%20Output.png
