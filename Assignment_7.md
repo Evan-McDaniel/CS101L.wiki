@@ -1,2 +1,3 @@
 In this lab we’ll write a program to read through a file containing information about fuel economy and output the results to a file above a threshold that the user gives.  If the user wants to see all vehicles with a combined mpg greater than 50, then your program will output that information to the file of their choosing.
-[https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_7/Screenshot/Screenshot%202021-10-22%20CS101%20Program_7%20Source%20code.png](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_7/Screenshot/Screenshot%202021-10-22%20CS101%20Program_7%20Source%20code.png)
+![](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_7/Screenshot/Screenshot%202021-10-22%20CS101%20Program_7%20Source%20code.png)
+![](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_7/Screenshot/Screenshot%202021-10-22%20CS101L%20Program_7%20Output.png)
