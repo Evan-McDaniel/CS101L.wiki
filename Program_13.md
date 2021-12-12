@@ -1,0 +1,5 @@
+Automated testing is an important skill for developers.  You can easily run a multitude of tests to make sure your functions and classes work as intended.  As you add functionality it will give you the peace of mind to know you haven’t broken anything.
+![](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_13/Screenshot/Screenshot%202021-12-12%20CS101L%20Program_13%20Source%20code.png)
+In the grades.py file I made 3 functions, total, average, and median which found the total average and median of a list as parameter respectively. In the assignment file I called these functions inside of a test class to test their functionalities when passed lists with varying values. each test had its own method inside the class which used assertions to compare values. I then called the tests to run from the main.
+![](https://github.com/Evan-McDaniel/CS101L/blob/main/Assignment_13/Screenshot/Screenshot%202021-12-12%20CS101L%20program_13%20Output.png)
+When the program was run it showed that all 8 tests were run successfully. 
